@@ -1,8 +1,8 @@
 {
   "positives": [
     {
-      "code": "YAY",
-      "change": 1.97
+      "code": "YIT",
+      "change": 2.48
     },
     {
       "code": "AOY",
@@ -15,16 +15,16 @@
   ],
   "warnings": [
     {
-      "code": "TI3",
-      "change": -2.94
-    },
-    {
-      "code": "YZG",
-      "change": -2.2
-    },
-    {
       "code": "GMI",
       "change": -2.05
+    },
+    {
+      "code": "BVF",
+      "change": -1.65
+    },
+    {
+      "code": "TI3",
+      "change": -1.44
     }
   ]
 }
