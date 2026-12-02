@@ -6,25 +6,25 @@
     },
     {
       "code": "AOY",
-      "change": 1.94
+      "change": 2.33
     },
     {
-      "code": "CPT",
-      "change": 1.78
+      "code": "MLT",
+      "change": 1.08
     }
   ],
   "warnings": [
     {
-      "code": "GMI",
-      "change": -2.05
-    },
-    {
-      "code": "BVF",
-      "change": -1.65
+      "code": "MHF",
+      "change": -1.59
     },
     {
       "code": "TI3",
       "change": -1.44
+    },
+    {
+      "code": "PPS",
+      "change": -1.4
     }
   ]
 }
