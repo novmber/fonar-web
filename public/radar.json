@@ -2,15 +2,15 @@
   "positives": [
     {
       "code": "AOY",
-      "change": 2.33
+      "change": 2.02
     },
     {
-      "code": "URA",
-      "change": 1.17
+      "code": "CPT",
+      "change": 1.2
     },
     {
-      "code": "BVD",
-      "change": 1.07
+      "code": "IKP",
+      "change": 1.2
     }
   ],
   "warnings": [
@@ -23,8 +23,8 @@
       "change": -1.59
     },
     {
-      "code": "BVF",
-      "change": -1.21
+      "code": "FMG",
+      "change": -1.31
     }
   ]
 }
