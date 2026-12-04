@@ -9,22 +9,22 @@
       "change": 2.44
     },
     {
-      "code": "AOY",
-      "change": 2.02
+      "code": "NTI",
+      "change": 2.01
     }
   ],
   "warnings": [
     {
       "code": "FMG",
-      "change": -1.31
+      "change": -1.74
     },
     {
-      "code": "NKC",
-      "change": -1.04
+      "code": "FPG",
+      "change": -1.44
     },
     {
-      "code": "IJP",
-      "change": -1.0
+      "code": "GMI",
+      "change": -1.09
     }
   ]
 }
