@@ -2,29 +2,29 @@
   "positives": [
     {
       "code": "THV",
-      "change": 2.83
+      "change": 4.42
+    },
+    {
+      "code": "YIT",
+      "change": 1.58
     },
     {
       "code": "URA",
-      "change": 2.44
-    },
-    {
-      "code": "NTI",
-      "change": 2.01
+      "change": 1.42
     }
   ],
   "warnings": [
     {
-      "code": "FMG",
-      "change": -1.74
-    },
-    {
-      "code": "FPG",
-      "change": -1.44
+      "code": "IJZ",
+      "change": -2.57
     },
     {
       "code": "GMI",
-      "change": -1.09
+      "change": -1.59
+    },
+    {
+      "code": "GO9",
+      "change": -1.01
     }
   ]
 }
