@@ -1,16 +1,16 @@
 {
   "positives": [
     {
-      "code": "THV",
-      "change": 4.51
+      "code": "MLT",
+      "change": 3.64
+    },
+    {
+      "code": "YAY",
+      "change": 2.53
     },
     {
       "code": "AFT",
       "change": 2.2
-    },
-    {
-      "code": "ASJ",
-      "change": 2.18
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -4.01
     },
     {
-      "code": "GIH",
-      "change": -2.1
+      "code": "PPS",
+      "change": -3.12
     },
     {
-      "code": "TI3",
-      "change": -2.07
+      "code": "NHY",
+      "change": -2.68
     }
   ]
 }
