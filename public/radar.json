@@ -5,26 +5,26 @@
       "change": 4.51
     },
     {
-      "code": "SKO",
-      "change": 1.35
+      "code": "AFT",
+      "change": 2.2
     },
     {
-      "code": "NUH",
-      "change": 1.31
+      "code": "ASJ",
+      "change": 2.18
     }
   ],
   "warnings": [
     {
       "code": "IJZ",
-      "change": -3.79
+      "change": -4.01
+    },
+    {
+      "code": "GIH",
+      "change": -2.1
     },
     {
       "code": "TI3",
       "change": -2.07
-    },
-    {
-      "code": "MAC",
-      "change": -1.26
     }
   ]
 }
