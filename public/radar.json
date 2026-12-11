@@ -1,16 +1,16 @@
 {
   "positives": [
     {
+      "code": "KNJ",
+      "change": 1.94
+    },
+    {
+      "code": "AFT",
+      "change": 1.56
+    },
+    {
       "code": "TLZ",
       "change": 1.55
-    },
-    {
-      "code": "YAY",
-      "change": 1.54
-    },
-    {
-      "code": "ADE",
-      "change": 1.37
     }
   ],
   "warnings": [
@@ -20,7 +20,7 @@
     },
     {
       "code": "IJZ",
-      "change": -3.15
+      "change": -2.72
     },
     {
       "code": "NTI",
