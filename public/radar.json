@@ -1,30 +1,30 @@
 {
   "positives": [
     {
-      "code": "TLZ",
-      "change": 2.26
-    },
-    {
       "code": "YAY",
-      "change": 1.88
+      "change": 1.85
     },
     {
-      "code": "YHZ",
-      "change": 1.51
+      "code": "NTI",
+      "change": 1.73
+    },
+    {
+      "code": "MLT",
+      "change": 1.11
     }
   ],
   "warnings": [
     {
-      "code": "THV",
-      "change": -2.62
-    },
-    {
-      "code": "PPS",
-      "change": -2.08
-    },
-    {
       "code": "PIL",
-      "change": -1.84
+      "change": -2.5
+    },
+    {
+      "code": "THV",
+      "change": -2.25
+    },
+    {
+      "code": "IJZ",
+      "change": -1.53
     }
   ]
 }
