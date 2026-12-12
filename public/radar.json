@@ -5,19 +5,15 @@
       "change": 2.26
     },
     {
-      "code": "KNJ",
-      "change": 1.94
-    },
-    {
       "code": "YAY",
       "change": 1.88
+    },
+    {
+      "code": "YHZ",
+      "change": 1.51
     }
   ],
   "warnings": [
-    {
-      "code": "IJZ",
-      "change": -2.72
-    },
     {
       "code": "THV",
       "change": -2.62
@@ -25,6 +21,10 @@
     {
       "code": "PPS",
       "change": -2.08
+    },
+    {
+      "code": "PIL",
+      "change": -1.84
     }
   ]
 }
