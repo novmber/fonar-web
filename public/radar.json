@@ -9,22 +9,22 @@
       "change": 1.73
     },
     {
-      "code": "PHK",
-      "change": 1.11
+      "code": "BVF",
+      "change": 1.67
     }
   ],
   "warnings": [
+    {
+      "code": "IOG",
+      "change": -2.66
+    },
     {
       "code": "PIL",
       "change": -2.5
     },
     {
-      "code": "THV",
-      "change": -2.25
-    },
-    {
-      "code": "IJZ",
-      "change": -1.53
+      "code": "GMC",
+      "change": -2.38
     }
   ]
 }
