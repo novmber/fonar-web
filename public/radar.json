@@ -2,15 +2,15 @@
   "positives": [
     {
       "code": "YAY",
-      "change": 1.85
-    },
-    {
-      "code": "NTI",
-      "change": 1.73
+      "change": 2.03
     },
     {
       "code": "BVF",
       "change": 1.67
+    },
+    {
+      "code": "AFT",
+      "change": 1.47
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -2.66
     },
     {
-      "code": "PIL",
+      "code": "YZG",
       "change": -2.5
     },
     {
-      "code": "GMC",
-      "change": -2.38
+      "code": "PPS",
+      "change": -2.4
     }
   ]
 }
