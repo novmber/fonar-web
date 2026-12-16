@@ -1,8 +1,8 @@
 {
   "positives": [
     {
-      "code": "YAY",
-      "change": 2.03
+      "code": "THV",
+      "change": 2.19
     },
     {
       "code": "GMI",
@@ -15,16 +15,16 @@
   ],
   "warnings": [
     {
+      "code": "YZG",
+      "change": -3.46
+    },
+    {
       "code": "GUK",
       "change": -3.26
     },
     {
       "code": "MJG",
       "change": -3.07
-    },
-    {
-      "code": "GMC",
-      "change": -3.0
     }
   ]
 }
