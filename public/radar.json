@@ -5,26 +5,26 @@
       "change": 2.19
     },
     {
-      "code": "GMI",
-      "change": 1.58
+      "code": "BSM",
+      "change": 1.19
     },
     {
-      "code": "BVF",
-      "change": 1.47
+      "code": "OPF",
+      "change": 1.11
     }
   ],
   "warnings": [
     {
-      "code": "YZG",
-      "change": -3.46
+      "code": "IOG",
+      "change": -4.99
     },
     {
-      "code": "GUK",
-      "change": -3.26
+      "code": "GMC",
+      "change": -4.75
     },
     {
       "code": "MJG",
-      "change": -3.07
+      "change": -4.24
     }
   ]
 }
