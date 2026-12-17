@@ -2,18 +2,22 @@
   "positives": [
     {
       "code": "THV",
-      "change": 2.19
+      "change": 1.78
+    },
+    {
+      "code": "SKO",
+      "change": 1.5
     },
     {
       "code": "BSM",
       "change": 1.19
-    },
-    {
-      "code": "OPF",
-      "change": 1.11
     }
   ],
   "warnings": [
+    {
+      "code": "YZG",
+      "change": -5.35
+    },
     {
       "code": "IOG",
       "change": -4.99
@@ -21,10 +25,6 @@
     {
       "code": "GMC",
       "change": -4.75
-    },
-    {
-      "code": "MJG",
-      "change": -4.24
     }
   ]
 }
