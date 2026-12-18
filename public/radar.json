@@ -1,23 +1,19 @@
 {
   "positives": [
     {
-      "code": "DHV",
-      "change": 3.16
-    },
-    {
       "code": "MLT",
       "change": 1.98
     },
     {
       "code": "THV",
       "change": 1.39
+    },
+    {
+      "code": "LTL",
+      "change": 1.29
     }
   ],
   "warnings": [
-    {
-      "code": "FPG",
-      "change": -4.23
-    },
     {
       "code": "YZG",
       "change": -3.68
@@ -25,6 +21,10 @@
     {
       "code": "IOG",
       "change": -3.59
+    },
+    {
+      "code": "FPG",
+      "change": -3.41
     }
   ]
 }
