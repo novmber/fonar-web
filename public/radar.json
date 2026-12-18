@@ -10,17 +10,17 @@
     },
     {
       "code": "THV",
-      "change": 1.78
+      "change": 1.39
     }
   ],
   "warnings": [
     {
-      "code": "YZG",
-      "change": -5.35
-    },
-    {
       "code": "FPG",
       "change": -4.23
+    },
+    {
+      "code": "YZG",
+      "change": -3.68
     },
     {
       "code": "IOG",
