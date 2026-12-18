@@ -1,16 +1,16 @@
 {
   "positives": [
     {
+      "code": "DHV",
+      "change": 3.16
+    },
+    {
+      "code": "MLT",
+      "change": 1.98
+    },
+    {
       "code": "THV",
       "change": 1.78
-    },
-    {
-      "code": "SKO",
-      "change": 1.5
-    },
-    {
-      "code": "BSM",
-      "change": 1.19
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -5.35
     },
     {
-      "code": "IOG",
-      "change": -4.99
+      "code": "FPG",
+      "change": -4.23
     },
     {
-      "code": "GMC",
-      "change": -4.75
+      "code": "IOG",
+      "change": -3.59
     }
   ]
 }
