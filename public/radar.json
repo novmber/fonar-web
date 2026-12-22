@@ -1,19 +1,23 @@
 {
   "positives": [
     {
+      "code": "IDI",
+      "change": 3.22
+    },
+    {
       "code": "PPS",
       "change": 1.8
     },
     {
-      "code": "ADE",
-      "change": 1.02
-    },
-    {
-      "code": "MLT",
-      "change": 1.01
+      "code": "HBU",
+      "change": 1.71
     }
   ],
   "warnings": [
+    {
+      "code": "IJZ",
+      "change": -3.43
+    },
     {
       "code": "FPG",
       "change": -3.41
@@ -21,10 +25,6 @@
     {
       "code": "PIL",
       "change": -3.35
-    },
-    {
-      "code": "FMG",
-      "change": -2.96
     }
   ]
 }
