@@ -2,29 +2,29 @@
   "positives": [
     {
       "code": "IDI",
-      "change": 3.22
+      "change": 4.85
     },
     {
       "code": "PPS",
       "change": 3.09
     },
     {
-      "code": "HBU",
-      "change": 1.71
+      "code": "YEF",
+      "change": 1.58
     }
   ],
   "warnings": [
     {
       "code": "IJZ",
-      "change": -3.43
-    },
-    {
-      "code": "FPG",
-      "change": -3.41
+      "change": -4.79
     },
     {
       "code": "THV",
       "change": -3.36
+    },
+    {
+      "code": "PIL",
+      "change": -2.45
     }
   ]
 }
