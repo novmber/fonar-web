@@ -6,11 +6,11 @@
     },
     {
       "code": "PPS",
-      "change": 3.09
+      "change": 3.67
     },
     {
-      "code": "YEF",
-      "change": 1.58
+      "code": "BIG",
+      "change": 1.56
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -4.79
     },
     {
-      "code": "THV",
-      "change": -3.36
+      "code": "FPG",
+      "change": -2.2
     },
     {
-      "code": "PIL",
-      "change": -2.45
+      "code": "MTV",
+      "change": -1.99
     }
   ]
 }
