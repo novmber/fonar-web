@@ -2,15 +2,15 @@
   "positives": [
     {
       "code": "PPS",
-      "change": 3.67
+      "change": 3.36
     },
     {
       "code": "IDI",
       "change": 2.12
     },
     {
-      "code": "NTI",
-      "change": 1.48
+      "code": "GZM",
+      "change": 1.2
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -4.19
     },
     {
-      "code": "MTV",
-      "change": -1.99
+      "code": "THV",
+      "change": -2.63
     },
     {
-      "code": "THV",
-      "change": -1.95
+      "code": "IOG",
+      "change": -1.7
     }
   ]
 }
