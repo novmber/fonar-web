@@ -6,11 +6,11 @@
     },
     {
       "code": "PPS",
-      "change": 3.17
+      "change": 3.27
     },
     {
-      "code": "IEV",
-      "change": 0.95
+      "code": "TI3",
+      "change": 1.4
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -3.46
     },
     {
-      "code": "THV",
-      "change": -1.95
+      "code": "YZG",
+      "change": -1.8
     },
     {
-      "code": "NHY",
-      "change": -1.81
+      "code": "IOG",
+      "change": -1.78
     }
   ]
 }
