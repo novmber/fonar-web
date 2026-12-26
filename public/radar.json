@@ -2,15 +2,15 @@
   "positives": [
     {
       "code": "IDI",
-      "change": 3.81
+      "change": 3.68
     },
     {
       "code": "PPS",
       "change": 3.17
     },
     {
-      "code": "GZM",
-      "change": 0.96
+      "code": "IEV",
+      "change": 0.95
     }
   ],
   "warnings": [
@@ -23,8 +23,8 @@
       "change": -1.95
     },
     {
-      "code": "GIH",
-      "change": -1.92
+      "code": "NHY",
+      "change": -1.81
     }
   ]
 }
