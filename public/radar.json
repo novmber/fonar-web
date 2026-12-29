@@ -1,16 +1,16 @@
 {
   "positives": [
     {
+      "code": "TI3",
+      "change": 2.16
+    },
+    {
       "code": "PPS",
-      "change": 3.27
+      "change": 2.07
     },
     {
       "code": "IDI",
       "change": 1.63
-    },
-    {
-      "code": "TI3",
-      "change": 1.4
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -3.32
     },
     {
-      "code": "YZG",
-      "change": -1.8
-    },
-    {
       "code": "IOG",
       "change": -1.64
+    },
+    {
+      "code": "YZG",
+      "change": -1.49
     }
   ]
 }
