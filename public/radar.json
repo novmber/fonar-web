@@ -9,22 +9,22 @@
       "change": 2.07
     },
     {
-      "code": "IDI",
-      "change": 1.63
+      "code": "NHY",
+      "change": 1.1
     }
   ],
   "warnings": [
     {
       "code": "IJZ",
-      "change": -3.32
-    },
-    {
-      "code": "IOG",
-      "change": -1.64
+      "change": -3.37
     },
     {
       "code": "YZG",
       "change": -1.49
+    },
+    {
+      "code": "MTV",
+      "change": -1.23
     }
   ]
 }
