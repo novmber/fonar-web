@@ -2,15 +2,15 @@
   "positives": [
     {
       "code": "TI3",
-      "change": 2.16
+      "change": 1.61
     },
     {
       "code": "PPS",
-      "change": 2.07
+      "change": 1.49
     },
     {
-      "code": "NHY",
-      "change": 1.1
+      "code": "YAY",
+      "change": 1.24
     }
   ],
   "warnings": [
@@ -19,12 +19,12 @@
       "change": -3.37
     },
     {
-      "code": "YZG",
-      "change": -1.49
+      "code": "MTV",
+      "change": -1.46
     },
     {
-      "code": "MTV",
-      "change": -1.23
+      "code": "RHI",
+      "change": -1.14
     }
   ]
 }
