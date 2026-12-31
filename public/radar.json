@@ -16,15 +16,15 @@
   "warnings": [
     {
       "code": "IJZ",
-      "change": -3.37
+      "change": -3.23
+    },
+    {
+      "code": "DHV",
+      "change": -1.6
     },
     {
       "code": "MTV",
       "change": -1.46
-    },
-    {
-      "code": "RHI",
-      "change": -1.14
     }
   ]
 }
