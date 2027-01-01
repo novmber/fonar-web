@@ -1,30 +1,30 @@
 {
   "positives": [
     {
+      "code": "FDG",
+      "change": 18.36
+    },
+    {
       "code": "THV",
       "change": 3.0
     },
     {
       "code": "TI3",
       "change": 1.67
-    },
-    {
-      "code": "PPS",
-      "change": 1.47
     }
   ],
   "warnings": [
     {
       "code": "IJZ",
-      "change": -3.23
+      "change": -2.81
     },
     {
-      "code": "TTL",
-      "change": -1.77
+      "code": "IOG",
+      "change": -1.94
     },
     {
-      "code": "DHV",
-      "change": -1.6
+      "code": "FPG",
+      "change": -1.88
     }
   ]
 }
